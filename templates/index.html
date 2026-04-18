@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clinic Booking</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-image: url("/static/bg1.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* 🔐 Admin Button */
+        .admin-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .admin-btn:hover {
+            opacity: 1;
+        }
+
+        .form-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 92%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        button:hover {
+            background: #34495e;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <!-- 👇 Admin Button -->
+    <a href="/admin" class="admin-btn">Admin</a>
+
+    <div class="form-box">
+
+        <h2>🏥 Book Appointment</h2>
+
+        <form method="POST">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="text" name="phone" placeholder="Phone" required>
+            <input type="date" name="date" required>
+
+            <button type="submit">Book Appointment</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
